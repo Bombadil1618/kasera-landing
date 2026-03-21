@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Kasera</title>
+  <meta name="description" content="Kasera's privacy policy. Your data is encrypted, never sold, and never shared with advertisers." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --bg: #F7F5F0; --ink: #1C1917; --ink-soft: #6B6560; --accent: #3D6B50; --accent-lt: #EAF2ED; --warm: #C4773B; --border: #DDD9CF; --radius: 12px; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, sans-serif; background: var(--bg); color: var(--ink); min-height: 100vh; -webkit-font-smoothing: antialiased; }
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 20px 40px; background: rgba(247,245,240,0.85); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+    .logo { font-family: 'DM Serif Display', Georgia, serif; font-size: 22px; letter-spacing: -0.3px; color: var(--ink); text-decoration: none; }
+    .logo span { color: var(--accent); }
+    .nav-cta { background: var(--accent); color: #fff; border: none; padding: 10px 22px; border-radius: 100px; font-size: 14px; font-weight: 500; cursor: pointer; text-decoration: none; transition: background 0.2s; }
+    .nav-cta:hover { background: #2e5540; }
+    .content { max-width: 720px; margin: 0 auto; padding: 120px 24px 80px; }
+    h1 { font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(32px, 5vw, 48px); line-height: 1.15; letter-spacing: -1px; margin-bottom: 8px; }
+    .last-updated { font-size: 14px; color: var(--ink-soft); margin-bottom: 48px; }
+    h2 { font-family: 'DM Serif Display', Georgia, serif; font-size: 24px; letter-spacing: -0.3px; margin-top: 40px; margin-bottom: 16px; }
+    p { font-size: 15.5px; line-height: 1.75; color: var(--ink-soft); margin-bottom: 16px; }
+    ul { margin-bottom: 16px; padding-left: 24px; }
+    li { font-size: 15.5px; line-height: 1.75; color: var(--ink-soft); margin-bottom: 8px; }
+    strong { color: var(--ink); font-weight: 600; }
+    .highlight-box { background: var(--accent-lt); border-radius: var(--radius); padding: 24px; margin: 32px 0; }
+    .highlight-box p { color: var(--accent); font-weight: 500; margin-bottom: 0; }
+    a { color: var(--accent); text-decoration: underline; }
+    a:hover { color: #2e5540; }
+    footer { border-top: 1px solid var(--border); padding: 32px 40px; display: flex; align-items: center; justify-content: space-between; }
+    footer .logo { font-size: 18px; }
+    footer p { font-size: 13px; color: var(--ink-soft); }
+    footer a { font-size: 13px; color: var(--ink-soft); text-decoration: none; }
+    footer a:hover { color: var(--ink); }
+    @media (max-width: 768px) { nav { padding: 16px 20px; } .content { padding: 100px 20px 60px; } footer { flex-direction: column; gap: 12px; text-align: center; } }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="logo" href="/">Kasera<span>.</span></a>
+    <a class="nav-cta" href="/#waitlist">Join Waitlist</a>
+  </nav>
+  <div class="content">
+    <h1>Privacy Policy</h1>
+    <p class="last-updated">Last updated: March 20, 2026</p>
+    <div class="highlight-box">
+      <p>Kasera is privacy-first by design. We never sell your data, never share it with advertisers, and never use tracking or ad networks. Calendar data never leaves your device. All other household data is encrypted in transit and at rest, and isolated so only your household can access it.</p>
+    </div>
+    <h2>Who we are</h2>
+    <p>Kasera ("we," "our," or "us") is a meal planning application designed to help families plan meals, manage groceries, and reduce food waste. This privacy policy explains how we collect, use, and protect your information when you use the Kasera mobile application and the kasera.app website.</p>
+    <h2>How Kasera stores your data</h2>
+    <p>Kasera uses a <strong>local-first architecture</strong>. Your data is stored in a database on your device (SQLite) and synced to a secure cloud database (hosted on Supabase) to enable multi-device access and household sharing between family members.</p>
+    <p>This means your household data — including family profiles, allergies, dietary restrictions, pantry items, and in future versions, meal plans and grocery lists — exists in two places: on your device and in our cloud sync database. The cloud copy is encrypted in transit (TLS/SSL) and at rest, and each household's data is isolated using Row Level Security so that no other household can access your information.</p>
+    <p>Our backend API (hosted on Vercel) is <strong>stateless</strong> and does not store user data. It handles authentication, and in future versions will relay anonymized requests to our AI meal planning service and route grocery affiliate links.</p>
+    <p><strong>Calendar data is the exception.</strong> If you connect your calendar, that data is read and processed entirely on your device. Calendar data is never synced to our cloud database, never sent to our servers, and never shared with any third party.</p>
+    <h2>What data we collect</h2>
+    <p>We collect the minimum data necessary to provide the service:</p>
+    <p><strong>Account information from Google Sign-In:</strong> When you sign in with Google, we receive your name, email address, and Google account identifier. We use this solely to create and authenticate your Kasera account. We do not access your Google contacts, Google Drive files, or any other Google data beyond basic profile information.</p>
+    <p><strong>Household data you enter:</strong> When you use the app, you provide information about your household. This includes family member names, dietary restrictions, food allergies, age groups, pantry items, quantities, and expiration dates. This data is stored on your device and synced to our cloud database to enable multi-device and multi-member access.</p>
+    <p><strong>Waitlist email (website only):</strong> If you join our waitlist on kasera.app, we collect your email address to notify you when Kasera launches. This is processed by Formspree, a third-party form service. We do not use your waitlist email for any other purpose.</p>
+    <h2>What data stays exclusively on your device</h2>
+    <p>The following data is stored only on your device and is never transmitted to any server:</p>
+    <ul><li>Calendar events and schedule data (if you connect your calendar)</li></ul>
+    <p>Calendar context is stripped before any data is sent to external services. We designed this separation specifically so that your schedule and personal calendar details remain fully under your control.</p>
+    <h2>How we may use AI for meal suggestions</h2>
+    <p>Kasera plans to use artificial intelligence to generate personalized meal plans. When requesting meal suggestions, we will send anonymized household context to our AI provider — this will include dietary restrictions, allergy information, and general preferences, but <strong>never</strong> personal names, calendar event details, medical information, or any data that could identify your family. AI meal planning features are not yet active and this section will be updated when they launch.</p>
+    <h2>Grocery affiliate links</h2>
+    <p>Kasera may offer the option to order groceries through partner services such as Instacart, Walmart, Amazon Fresh, and Kroger. If you use this feature, your grocery list items will be sent to the selected partner. We will receive a small referral fee from these partners. We will not share your personal information, family profiles, or dietary data with grocery partners — only the grocery list items you choose to send. This feature is not yet active.</p>
+    <h2>Data we do NOT collect or share</h2>
+    <ul>
+      <li>We do not sell your personal data to anyone, ever</li>
+      <li>We do not share your data with advertisers</li>
+      <li>We do not use tracking pixels, ad networks, or behavioral analytics that identify you</li>
+      <li>We do not store or access your passwords (authentication is handled by Google)</li>
+      <li>We do not read, store, or transmit your calendar event content to our servers</li>
+      <li>We do not use your household data for any purpose other than providing the Kasera service to you</li>
+    </ul>
+    <h2>Data retention and deletion</h2>
+    <p>Your household data exists on your device and in our cloud sync database. If you uninstall Kasera, your local data is removed with the app, but your cloud-synced data remains until you request deletion.</p>
+    <p>To delete your account and all associated cloud data, email us at <a href="mailto:hello@kasera.app">hello@kasera.app</a>. We will delete your account, household data, and all associated cloud-synced data within 30 days of your request.</p>
+    <p>Waitlist emails are retained until launch and then deleted unless you choose to create an account.</p>
+    <h2>Children's privacy</h2>
+    <p>Kasera is designed for use by adults managing household meals. We do not knowingly collect personal information directly from children under 13. Family member profiles (including children's names and allergy information) are created and managed by the adult account holder. This data is stored on the account holder's device and synced to our cloud database as described in this policy.</p>
+    <h2>Security</h2>
+    <p>We use industry-standard security measures to protect your data, including encrypted connections (TLS/SSL) for all data in transit, encryption at rest for cloud-synced data, and Row Level Security at the database level to isolate each household's data from all others. However, no method of electronic storage or transmission is 100% secure, and we cannot guarantee absolute security.</p>
+    <h2>Third-party services</h2>
+    <p>Kasera uses the following third-party services:</p>
+    <ul>
+      <li><strong>Google</strong> — for account authentication (Sign-In with Google)</li>
+      <li><strong>Supabase</strong> — for cloud database hosting and user authentication</li>
+      <li><strong>PowerSync</strong> — for real-time data synchronization between your device and the cloud database</li>
+      <li><strong>Formspree</strong> — for processing waitlist signups on our website</li>
+      <li><strong>Vercel</strong> — for hosting our website and backend API</li>
+    </ul>
+    <p>In future versions, we plan to use <strong>Anthropic (Claude AI)</strong> for generating meal plan suggestions. When active, it will receive only anonymized dietary context, never personal data. This section will be updated when AI features launch.</p>
+    <p>Each of these services has its own privacy policy. We encourage you to review them.</p>
+    <h2>Your rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+      <li>Access the personal data we hold about you, including your account information and household data stored in our cloud database</li>
+      <li>Request deletion of your account and all associated data by emailing <a href="mailto:hello@kasera.app">hello@kasera.app</a></li>
+      <li>Disconnect your Google account at any time</li>
+      <li>Opt out of the waitlist at any time by contacting us</li>
+    </ul>
+    <p>For California residents (CCPA): We do not sell personal information. For EU residents (GDPR): You may request access to, correction of, or deletion of any personal data we hold, including household data in our cloud database, by contacting us at <a href="mailto:hello@kasera.app">hello@kasera.app</a>.</p>
+    <h2>Changes to this policy</h2>
+    <p>We may update this privacy policy from time to time. We will notify you of any material changes through the app or by email. The "last updated" date at the top of this page indicates when this policy was most recently revised.</p>
+    <h2>Contact us</h2>
+    <p>If you have questions about this privacy policy or your data, please contact us at <a href="mailto:hello@kasera.app">hello@kasera.app</a>.</p>
+  </div>
+  <footer>
+    <a class="logo" href="/">Kasera<span style="color:var(--accent)">.</span></a>
+    <p>&copy; 2026 Kasera. All rights reserved.</p>
+    <div><a href="/privacy">Privacy</a> &nbsp;&middot;&nbsp; <a href="/terms">Terms</a> &nbsp;&middot;&nbsp; <a href="mailto:hello@kasera.app">hello@kasera.app</a></div>
+  </footer>
+</body>
+</html>
